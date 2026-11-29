@@ -20,7 +20,7 @@ endif()
 
 option(MCP_LLDB_BUILD_TESTS "Build the tests" ${PROJECT_IS_TOP_LEVEL})
 set(MCP_LLDB_SDK_GIT_TAG
-    "e7d0758ec8f4a2c901d3d4c9a2b16c300973a2b0"
+    "v0.4.0"
     CACHE STRING "mcp-cpp-sdk commit or tag to fetch")
 
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
